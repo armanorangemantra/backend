@@ -1,0 +1,9 @@
+server:
+  port: ${PORT:8080}
+
+app:
+  # local = save to disk (default, for testing) | gcs = Google Cloud Storage
+  storage: ${STORAGE:local}
+  local-dir: ${LOCAL_DIR:./recordings}
+  gcs-bucket: ${GCS_BUCKET:my-recordings-bucket}
+  allowed-origins: ${ALLOWED_ORIGINS:http://localhost:5173}
